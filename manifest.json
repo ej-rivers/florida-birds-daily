@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-11-27T19:50:15.584Z",
+  "generated_at": "2026-11-28T18:42:56.509Z",
   "entries": [
+    {
+      "date": "2026-11-28",
+      "date_label": "Sat Nov 28",
+      "common_name": "Wood Stork",
+      "scientific_name": "Mycteria americana",
+      "species_code": "woosto",
+      "url": "/florida-birds-daily/2026/11/28.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/WoodStorkWhole.JPG/1280px-WoodStorkWhole.JPG",
+      "region_label": "Old Conners Hwy, Canal Point US-FL",
+      "lat": 26.848593,
+      "lng": -80.610763,
+      "location_name": "Old Conners Hwy, Canal Point US-FL",
+      "total_sightings": 162,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Collier",
+        "Alachua"
+      ]
+    },
     {
       "date": "2026-11-27",
       "date_label": "Fri Nov 27",
