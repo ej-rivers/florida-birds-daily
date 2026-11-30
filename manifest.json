@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-11-29T19:02:57.743Z",
+  "generated_at": "2026-11-30T23:57:20.040Z",
   "entries": [
+    {
+      "date": "2026-11-30",
+      "date_label": "Mon Nov 30",
+      "common_name": "Sandwich Tern",
+      "scientific_name": "Thalasseus sandvicensis",
+      "species_code": "santer1",
+      "url": "/florida-birds-daily/2026/11/30.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Thalasseus_sandvicensis_-_Sandwich_Tern%2C_Adana_2016-11-05_01-1.jpg/1280px-Thalasseus_sandvicensis_-_Sandwich_Tern%2C_Adana_2016-11-05_01-1.jpg",
+      "region_label": "Blind Pass",
+      "lat": 26.4810218,
+      "lng": -82.1818542,
+      "location_name": "Blind Pass",
+      "total_sightings": 37,
+      "lookback_days": 7,
+      "top_counties": [
+        "Collier",
+        "Brevard",
+        "Duval"
+      ]
+    },
     {
       "date": "2026-11-29",
       "date_label": "Sun Nov 29",
