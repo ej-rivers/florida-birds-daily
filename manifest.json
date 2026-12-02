@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-11-30T23:57:20.040Z",
+  "generated_at": "2026-12-02T08:33:56.803Z",
   "entries": [
+    {
+      "date": "2026-12-02",
+      "date_label": "Wed Dec 2",
+      "common_name": "Brown-headed Cowbird",
+      "scientific_name": "Molothrus ater",
+      "species_code": "bnhcow",
+      "url": "/florida-birds-daily/2026/12/02.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Molothrus_ater_immature_CT.jpg/1280px-Molothrus_ater_immature_CT.jpg",
+      "region_label": "Chapmans Pond and Nature Trails",
+      "lat": 29.6184836,
+      "lng": -82.4188213,
+      "location_name": "Chapmans Pond and Nature Trails",
+      "total_sightings": 45,
+      "lookback_days": 7,
+      "top_counties": [
+        "Hillsborough",
+        "Alachua",
+        "Brevard"
+      ]
+    },
     {
       "date": "2026-11-30",
       "date_label": "Mon Nov 30",
