@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-02T08:33:56.803Z",
+  "generated_at": "2026-12-03T13:09:59.031Z",
   "entries": [
+    {
+      "date": "2026-12-03",
+      "date_label": "Thu Dec 3",
+      "common_name": "Red-winged Blackbird",
+      "scientific_name": "Agelaius phoeniceus",
+      "species_code": "rewbla",
+      "url": "/florida-birds-daily/2026/12/03.html",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/02/Blackbird-sunset-03.jpg",
+      "region_label": "Paynes Prairie Preserve SP--US-441 observation deck",
+      "lat": 29.5740753,
+      "lng": -82.3350487,
+      "location_name": "Paynes Prairie Preserve SP--US-441 observation deck",
+      "total_sightings": 290,
+      "lookback_days": 7,
+      "top_counties": [
+        "Alachua",
+        "Palm Beach",
+        "Hillsborough"
+      ]
+    },
     {
       "date": "2026-12-02",
       "date_label": "Wed Dec 2",
