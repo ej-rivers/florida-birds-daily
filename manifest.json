@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-03T13:09:59.031Z",
+  "generated_at": "2026-12-04T19:44:02.972Z",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "date_label": "Fri Dec 4",
+      "common_name": "Prairie Willet",
+      "scientific_name": "Tringa inornata",
+      "species_code": "willet3",
+      "url": "/florida-birds-daily/2026/12/04.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Willet_on_Seedskadee_National_Wildlife_Refuge_%2840833321493%29.jpg/1280px-Willet_on_Seedskadee_National_Wildlife_Refuge_%2840833321493%29.jpg",
+      "region_label": "MacDill AFB - Recreational Beach Area",
+      "lat": 27.8227314,
+      "lng": -82.4857999,
+      "location_name": "MacDill AFB - Recreational Beach Area",
+      "total_sightings": 197,
+      "lookback_days": 7,
+      "top_counties": [
+        "Sarasota",
+        "Brevard",
+        "Collier"
+      ]
+    },
     {
       "date": "2026-12-03",
       "date_label": "Thu Dec 3",
