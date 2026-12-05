@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-04T19:44:02.972Z",
+  "generated_at": "2026-12-05T19:08:54.206Z",
   "entries": [
+    {
+      "date": "2026-12-05",
+      "date_label": "Sat Dec 5",
+      "common_name": "Black-bellied Whistling-Duck",
+      "scientific_name": "Dendrocygna autumnalis",
+      "species_code": "bbwduc",
+      "url": "/florida-birds-daily/2026/12/05.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Whistling_duck_flight02_-_natures_pics.jpg/1280px-Whistling_duck_flight02_-_natures_pics.jpg",
+      "region_label": "US-FL-Naples-9282-9290 Lely Resort Blvd - 26.0699x-81.7063",
+      "lat": 26.069874,
+      "lng": -81.706314,
+      "location_name": "US-FL-Naples-9282-9290 Lely Resort Blvd - 26.0699x-81.7063",
+      "total_sightings": 91,
+      "lookback_days": 7,
+      "top_counties": [
+        "Alachua",
+        "Palm Beach",
+        "Charlotte"
+      ]
+    },
     {
       "date": "2026-12-04",
       "date_label": "Fri Dec 4",
