@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-05T19:08:54.206Z",
+  "generated_at": "2026-12-06T19:06:25.550Z",
   "entries": [
+    {
+      "date": "2026-12-06",
+      "date_label": "Sun Dec 6",
+      "common_name": "Common Grackle",
+      "scientific_name": "Quiscalus quiscula",
+      "species_code": "comgra",
+      "url": "/florida-birds-daily/2026/12/06.html",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Quiscalus-quiscula-001.jpg",
+      "region_label": "Refugio Perdido",
+      "lat": 27.5694979,
+      "lng": -80.3886198,
+      "location_name": "Refugio Perdido",
+      "total_sightings": 313,
+      "lookback_days": 7,
+      "top_counties": [
+        "Palm Beach",
+        "Brevard",
+        "Broward"
+      ]
+    },
     {
       "date": "2026-12-05",
       "date_label": "Sat Dec 5",
