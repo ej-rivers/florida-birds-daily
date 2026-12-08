@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-06T19:06:25.550Z",
+  "generated_at": "2026-12-08T00:22:46.898Z",
   "entries": [
+    {
+      "date": "2026-12-07",
+      "date_label": "Mon Dec 7",
+      "common_name": "Black Skimmer",
+      "scientific_name": "Rynchops niger",
+      "species_code": "blkski",
+      "url": "/florida-birds-daily/2026/12/07.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Black_skimmer_%28Rynchops_niger%29_in_flight.jpg/1280px-Black_skimmer_%28Rynchops_niger%29_in_flight.jpg",
+      "region_label": "Huguenot Memorial City Park",
+      "lat": 30.4112444,
+      "lng": -81.4206594,
+      "location_name": "Huguenot Memorial City Park",
+      "total_sightings": 34,
+      "lookback_days": 7,
+      "top_counties": [
+        "Collier",
+        "Duval",
+        "Brevard"
+      ]
+    },
     {
       "date": "2026-12-06",
       "date_label": "Sun Dec 6",
