@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-08T00:22:46.898Z",
+  "generated_at": "2026-12-08T22:15:43.157Z",
   "entries": [
+    {
+      "date": "2026-12-08",
+      "date_label": "Tue Dec 8",
+      "common_name": "Blue-winged Teal",
+      "scientific_name": "Spatula discors",
+      "species_code": "buwtea",
+      "url": "/florida-birds-daily/2026/12/08.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Anas_discors_MHNT.ZOO.2010.11.32.6.jpg/1280px-Anas_discors_MHNT.ZOO.2010.11.32.6.jpg",
+      "region_label": "Tamiami Trail East, Naples, Florida, US (25.936, -81.457)",
+      "lat": 25.9364649,
+      "lng": -81.4567502,
+      "location_name": "Tamiami Trail East, Naples, Florida, US (25.936, -81.457)",
+      "total_sightings": 57,
+      "lookback_days": 7,
+      "top_counties": [
+        "Collier",
+        "Broward",
+        "Hernando"
+      ]
+    },
     {
       "date": "2026-12-07",
       "date_label": "Mon Dec 7",
