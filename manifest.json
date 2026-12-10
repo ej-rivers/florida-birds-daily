@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-08T22:15:43.157Z",
+  "generated_at": "2026-12-10T01:20:59.312Z",
   "entries": [
+    {
+      "date": "2026-12-09",
+      "date_label": "Wed Dec 9",
+      "common_name": "Fish Crow",
+      "scientific_name": "Corvus ossifragus",
+      "species_code": "fiscro",
+      "url": "/florida-birds-daily/2026/12/09.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Fish_crow_in_Red_Hook_%2842712%29.jpg/1280px-Fish_crow_in_Red_Hook_%2842712%29.jpg",
+      "region_label": "Stuart, Florida, US (27.199, -80.216)",
+      "lat": 27.1989949,
+      "lng": -80.2163241,
+      "location_name": "Stuart, Florida, US (27.199, -80.216)",
+      "total_sightings": 341,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Broward",
+        "Alachua"
+      ]
+    },
     {
       "date": "2026-12-08",
       "date_label": "Tue Dec 8",
