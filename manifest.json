@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-10T01:20:59.312Z",
+  "generated_at": "2026-12-11T04:14:44.686Z",
   "entries": [
+    {
+      "date": "2026-12-10",
+      "date_label": "Thu Dec 10",
+      "common_name": "Ruddy Duck",
+      "scientific_name": "Oxyura jamaicensis",
+      "species_code": "rudduc",
+      "url": "/florida-birds-daily/2026/12/10.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Ruddy_Duck_%28Oxyura_jamaicensis%29_RWD2.jpg/1280px-Ruddy_Duck_%28Oxyura_jamaicensis%29_RWD2.jpg",
+      "region_label": "Newnans Lake--Palm Point Park",
+      "lat": 29.6364,
+      "lng": -82.2382,
+      "location_name": "Newnans Lake--Palm Point Park",
+      "total_sightings": 22,
+      "lookback_days": 7,
+      "top_counties": [
+        "Duval",
+        "Brevard",
+        "Alachua"
+      ]
+    },
     {
       "date": "2026-12-09",
       "date_label": "Wed Dec 9",
