@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-11T04:14:44.686Z",
+  "generated_at": "2026-12-12T03:59:40.572Z",
   "entries": [
+    {
+      "date": "2026-12-11",
+      "date_label": "Fri Dec 11",
+      "common_name": "Common Loon",
+      "scientific_name": "Gavia immer",
+      "species_code": "comloo",
+      "url": "/florida-birds-daily/2026/12/11.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Common_Loon_head_sideways.jpg/1280px-Common_Loon_head_sideways.jpg",
+      "region_label": "Town Point, Gulf Breeze",
+      "lat": 30.3602144,
+      "lng": -87.2012624,
+      "location_name": "Town Point, Gulf Breeze",
+      "total_sightings": 56,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Escambia",
+        "Alachua"
+      ]
+    },
     {
       "date": "2026-12-10",
       "date_label": "Thu Dec 10",
