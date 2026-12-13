@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-12T03:59:40.572Z",
+  "generated_at": "2026-12-13T02:37:33.847Z",
   "entries": [
+    {
+      "date": "2026-12-12",
+      "date_label": "Sat Dec 12",
+      "common_name": "Dunlin",
+      "scientific_name": "Calidris alpina",
+      "species_code": "dunlin",
+      "url": "/florida-birds-daily/2026/12/12.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Calidris-alpina-001.jpg/1280px-Calidris-alpina-001.jpg",
+      "region_label": "Bowmans Beach Regional Park",
+      "lat": 26.4604691,
+      "lng": -82.1558154,
+      "location_name": "Bowmans Beach Regional Park",
+      "total_sightings": 22,
+      "lookback_days": 7,
+      "top_counties": [
+        "Duval",
+        "Brevard",
+        "Franklin"
+      ]
+    },
     {
       "date": "2026-12-11",
       "date_label": "Fri Dec 11",
