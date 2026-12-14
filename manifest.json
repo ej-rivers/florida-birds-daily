@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-13T02:37:33.847Z",
+  "generated_at": "2026-12-14T02:22:35.682Z",
   "entries": [
+    {
+      "date": "2026-12-13",
+      "date_label": "Sun Dec 13",
+      "common_name": "Red Knot",
+      "scientific_name": "Calidris canutus",
+      "species_code": "redkno",
+      "url": "/florida-birds-daily/2026/12/13.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Calidris_canutus_%28summer%29.jpg/1280px-Calidris_canutus_%28summer%29.jpg",
+      "region_label": "North Lido Beach Park",
+      "lat": 27.3167045,
+      "lng": -82.583995,
+      "location_name": "North Lido Beach Park",
+      "total_sightings": 17,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Duval",
+        "Collier"
+      ]
+    },
     {
       "date": "2026-12-12",
       "date_label": "Sat Dec 12",
