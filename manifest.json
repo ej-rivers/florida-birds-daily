@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-14T02:22:35.682Z",
+  "generated_at": "2026-12-15T08:22:40.233Z",
   "entries": [
+    {
+      "date": "2026-12-15",
+      "date_label": "Tue Dec 15",
+      "common_name": "Ring-billed Gull",
+      "scientific_name": "Larus delawarensis",
+      "species_code": "ribgul",
+      "url": "/florida-birds-daily/2026/12/15.html",
+      "thumb": "",
+      "region_label": "Frank Rendon Park/Daytona Beach Shores",
+      "lat": 29.1803062,
+      "lng": -80.9837973,
+      "location_name": "Frank Rendon Park/Daytona Beach Shores",
+      "total_sightings": 183,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Collier",
+        "Hillsborough"
+      ]
+    },
     {
       "date": "2026-12-13",
       "date_label": "Sun Dec 13",
