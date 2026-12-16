@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-15T08:22:40.233Z",
+  "generated_at": "2026-12-16T20:11:01.434Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "date_label": "Wed Dec 16",
+      "common_name": "Killdeer",
+      "scientific_name": "Charadrius vociferus",
+      "species_code": "killde",
+      "url": "/florida-birds-daily/2026/12/16.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Killdeer_on_nest_%28Charadrius_vociferus%29.jpg/1280px-Killdeer_on_nest_%28Charadrius_vociferus%29.jpg",
+      "region_label": "Fruitville Rd. and surrounding area, Sarasota US-FL",
+      "lat": 27.338635,
+      "lng": -82.349244,
+      "location_name": "Fruitville Rd. and surrounding area, Sarasota US-FL",
+      "total_sightings": 174,
+      "lookback_days": 7,
+      "top_counties": [
+        "Alachua",
+        "Charlotte",
+        "Brevard"
+      ]
+    },
     {
       "date": "2026-12-15",
       "date_label": "Tue Dec 15",
