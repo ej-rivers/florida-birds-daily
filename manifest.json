@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-16T20:11:01.434Z",
+  "generated_at": "2026-12-17T17:07:44.634Z",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "date_label": "Thu Dec 17",
+      "common_name": "Lesser Black-backed Gull",
+      "scientific_name": "Larus fuscus",
+      "species_code": "lbbgul",
+      "url": "/florida-birds-daily/2026/12/17.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lesser_black-backed_gull_%28Larus_fuscus_intermedius%29_in_flight_composite.jpg/1280px-Lesser_black-backed_gull_%28Larus_fuscus_intermedius%29_in_flight_composite.jpg",
+      "region_label": "Suntree Bay  neighborhood",
+      "lat": 28.241404,
+      "lng": -80.687729,
+      "location_name": "Suntree Bay  neighborhood",
+      "total_sightings": 56,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Broward",
+        "Collier"
+      ]
+    },
     {
       "date": "2026-12-16",
       "date_label": "Wed Dec 16",
