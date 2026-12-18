@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-17T17:07:44.634Z",
+  "generated_at": "2026-12-18T16:38:55.241Z",
   "entries": [
+    {
+      "date": "2026-12-18",
+      "date_label": "Fri Dec 18",
+      "common_name": "Laughing Gull",
+      "scientific_name": "Leucophaeus atricilla",
+      "species_code": "laugul",
+      "url": "/florida-birds-daily/2026/12/18.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Leucophaeus_atricilla_stare.jpg/1280px-Leucophaeus_atricilla_stare.jpg",
+      "region_label": "Riverside Park, Palmetto US-FL 27.51099, -82.57317",
+      "lat": 27.51099,
+      "lng": -82.573167,
+      "location_name": "Riverside Park, Palmetto US-FL 27.51099, -82.57317",
+      "total_sightings": 228,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Manatee",
+        "Collier"
+      ]
+    },
     {
       "date": "2026-12-17",
       "date_label": "Thu Dec 17",
