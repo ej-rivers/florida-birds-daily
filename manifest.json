@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-18T16:38:55.241Z",
+  "generated_at": "2026-12-19T15:43:46.715Z",
   "entries": [
+    {
+      "date": "2026-12-19",
+      "date_label": "Sat Dec 19",
+      "common_name": "Ring-necked Duck",
+      "scientific_name": "Aythya collaris",
+      "species_code": "rinduc",
+      "url": "/florida-birds-daily/2026/12/19.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ring-necked_Duck_%28m%29_%2826265137481%29.jpg/1280px-Ring-necked_Duck_%28m%29_%2826265137481%29.jpg",
+      "region_label": "Lakeland CBC, Eagle Lake Sector, 2020",
+      "lat": 27.9815806,
+      "lng": -81.7598144,
+      "location_name": "Lakeland CBC, Eagle Lake Sector, 2020",
+      "total_sightings": 73,
+      "lookback_days": 7,
+      "top_counties": [
+        "Duval",
+        "Pinellas",
+        "Alachua"
+      ]
+    },
     {
       "date": "2026-12-18",
       "date_label": "Fri Dec 18",
