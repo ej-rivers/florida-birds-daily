@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-19T15:43:46.715Z",
+  "generated_at": "2026-12-20T15:59:46.002Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "date_label": "Sun Dec 20",
+      "common_name": "European Starling",
+      "scientific_name": "Sturnus vulgaris",
+      "species_code": "eursta",
+      "url": "/florida-birds-daily/2026/12/20.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sturnus_vulgaris_-California-8.jpg/1280px-Sturnus_vulgaris_-California-8.jpg",
+      "region_label": "Miami Beach",
+      "lat": 25.8166587,
+      "lng": -80.1209521,
+      "location_name": "Miami Beach",
+      "total_sightings": 176,
+      "lookback_days": 7,
+      "top_counties": [
+        "Broward",
+        "Brevard",
+        "Collier"
+      ]
+    },
     {
       "date": "2026-12-19",
       "date_label": "Sat Dec 19",
