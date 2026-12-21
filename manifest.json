@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-20T15:59:46.002Z",
+  "generated_at": "2026-12-21T20:06:41.029Z",
   "entries": [
+    {
+      "date": "2026-12-21",
+      "date_label": "Mon Dec 21",
+      "common_name": "Canada Goose",
+      "scientific_name": "Branta canadensis",
+      "species_code": "cangoo",
+      "url": "/florida-birds-daily/2026/12/21.html",
+      "thumb": "",
+      "region_label": "Westside Industrial Park",
+      "lat": 30.374023,
+      "lng": -81.7898762,
+      "location_name": "Westside Industrial Park",
+      "total_sightings": 65,
+      "lookback_days": 7,
+      "top_counties": [
+        "Duval",
+        "Manatee",
+        "Clay"
+      ]
+    },
     {
       "date": "2026-12-20",
       "date_label": "Sun Dec 20",
