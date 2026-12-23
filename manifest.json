@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-22T17:52:50.985Z",
+  "generated_at": "2026-12-23T17:46:30.329Z",
   "entries": [
+    {
+      "date": "2026-12-23",
+      "date_label": "Wed Dec 23",
+      "common_name": "Tree Swallow",
+      "scientific_name": "Tachycineta bicolor",
+      "species_code": "treswa",
+      "url": "/florida-birds-daily/2026/12/23.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tree_swallow_in_JBWR_%2824712%29.jpg/1280px-Tree_swallow_in_JBWR_%2824712%29.jpg",
+      "region_label": "Lake Woodruff NWR",
+      "lat": 29.1092685,
+      "lng": -81.3752445,
+      "location_name": "Lake Woodruff NWR",
+      "total_sightings": 335,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Charlotte",
+        "Collier"
+      ]
+    },
     {
       "date": "2026-12-22",
       "date_label": "Tue Dec 22",
