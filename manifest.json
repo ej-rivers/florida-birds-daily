@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-23T17:46:30.329Z",
+  "generated_at": "2026-12-24T17:35:33.474Z",
   "entries": [
+    {
+      "date": "2026-12-24",
+      "date_label": "Thu Dec 24",
+      "common_name": "Glossy Ibis",
+      "scientific_name": "Plegadis falcinellus",
+      "species_code": "gloibi",
+      "url": "/florida-birds-daily/2026/12/24.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Plegadis_falcinellus_%28aka%29.jpg/1280px-Plegadis_falcinellus_%28aka%29.jpg",
+      "region_label": "The Celery Fields--Raymond Rd Boardwalk and Area",
+      "lat": 27.32009,
+      "lng": -82.43698,
+      "location_name": "The Celery Fields--Raymond Rd Boardwalk and Area",
+      "total_sightings": 99,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Collier",
+        "Charlotte"
+      ]
+    },
     {
       "date": "2026-12-23",
       "date_label": "Wed Dec 23",
