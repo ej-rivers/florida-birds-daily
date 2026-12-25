@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-24T17:35:33.474Z",
+  "generated_at": "2026-12-25T17:31:07.765Z",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "date_label": "Fri Dec 25",
+      "common_name": "American Coot",
+      "scientific_name": "Fulica americana",
+      "species_code": "y00475",
+      "url": "/florida-birds-daily/2026/12/25.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/American-coot-casey-klebba.jpg/1280px-American-coot-casey-klebba.jpg",
+      "region_label": "Merritt Island NWR--Black Point Wildlife Drive",
+      "lat": 28.6575241,
+      "lng": -80.7545391,
+      "location_name": "Merritt Island NWR--Black Point Wildlife Drive",
+      "total_sightings": 193,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Broward",
+        "Palm Beach"
+      ]
+    },
     {
       "date": "2026-12-24",
       "date_label": "Thu Dec 24",
