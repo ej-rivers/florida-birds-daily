@@ -1,7 +1,27 @@
 {
   "site": "Florida Birds Daily",
-  "generated_at": "2026-12-25T17:31:07.765Z",
+  "generated_at": "2026-12-26T16:47:35.455Z",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "date_label": "Sat Dec 26",
+      "common_name": "Lesser Scaup",
+      "scientific_name": "Aythya affinis",
+      "species_code": "lessca",
+      "url": "/florida-birds-daily/2026/12/26.html",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Aythya_affinis.JPG/1280px-Aythya_affinis.JPG",
+      "region_label": "Briar Creek",
+      "lat": 28.0363797,
+      "lng": -82.7019882,
+      "location_name": "Briar Creek",
+      "total_sightings": 93,
+      "lookback_days": 7,
+      "top_counties": [
+        "Brevard",
+        "Alachua",
+        "Indian River"
+      ]
+    },
     {
       "date": "2026-12-25",
       "date_label": "Fri Dec 25",
